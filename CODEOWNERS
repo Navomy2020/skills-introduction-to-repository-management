@@ -1,0 +1,7 @@
+# Core functionality - changes here should be rare!
+/src/app.py                   @Navomy2020
+/src/backend/database.py      @Navomy2020
+/src/backend/routers/auth.py  @Navomy2020
+
+# The frontend will need refactored soon to be more object oriented.
+/src/static/   @Navomy2020
